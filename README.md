@@ -1,4 +1,4 @@
-# Cuci In — Sistem Pengelolaan Laundry
+# LaundryX — Sistem Pengelolaan Laundry
 
 Aplikasi berbasis web untuk mengelola operasional laundry multi-outlet, mulai dari pesanan pelanggan hingga transaksi, pembayaran, dan laporan.
 
