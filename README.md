@@ -29,7 +29,7 @@ Resolusi tangkapan layar: **1440 × 1000**.
 
 - PHP 8.2+
 - Laravel 12
-- SQLite (konfigurasi awal; dapat disesuaikan ke MySQL)
+- MySQL
 - Node.js dan npm untuk aset frontend (Vite)
 - Composer untuk dependency PHP
 
