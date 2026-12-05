@@ -2,6 +2,18 @@
 
 Aplikasi berbasis web untuk mengelola operasional laundry multi-outlet, mulai dari pesanan pelanggan hingga transaksi, pembayaran, dan laporan.
 
+## Tangkapan layar desktop
+
+Resolusi tangkapan layar: **1440 × 1000**.
+
+### Beranda
+
+![Tampilan beranda Cuci In pada desktop](screenshots/beranda-desktop.png)
+
+### Pemesanan online
+
+![Tampilan halaman pemesanan online pada desktop](screenshots/pesanan-online-desktop.png)
+
 ## Fitur
 
 - **Multi-role:** dashboard dan alur kerja untuk admin, kasir, owner, dan pelanggan.
